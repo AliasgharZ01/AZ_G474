@@ -1,7 +1,7 @@
 # AZ_G474 — STM32G474 Development Header Board
 
 <p align="center">
-&#x20; <img src="Images/AZ_G474_top-view\.jpg" width="600" alt="AZ_G474 Top View">
+&#x20; <img src="Images/AZ_G474_top-view.jpg" width="600" alt="AZ_G474 Top View">
 </p>
 
 <p align="center">
