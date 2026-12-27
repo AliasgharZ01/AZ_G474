@@ -1,19 +1,19 @@
 # AZ_G474 — STM32G474 Development Header Board
 
-\<p align="center">
-&#x20; \<img src="Images/AZ_G474_top-view\.jpg" width="600" alt="AZ_G474 Top View">
-\</p>
+<p align="center">
+&#x20; <img src="Images/AZ_G474_top-view\.jpg" width="600" alt="AZ_G474 Top View">
+</p>
 
-\<p align="center">
-&#x20; \<b>Compact STM32G474 Development Board\</b>
-&#x20; \<br>
+<p align="center">
+&#x20; <b>Compact STM32G474 Development Board\</b>
+&#x20; <br>
 &#x20; Hardware Design | Schematic | Datasheet | Documentation
-\</p>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://lionelectronic.ir/products/7206-AZ_G474](https://lionelectronic.ir/products/7206-AZ_G474)">Product Page\</a> •
-&#x20; \<a href="[https://github.com/AliasgharZ01/AZ_G474](https://github.com/AliasgharZ01/AZ_G474)">GitHub Repository\</a>
-\</p>
+<p align="center">
+&#x20; <a href="[https://lionelectronic.ir/products/7206-AZ_G474](https://lionelectronic.ir/products/7206-AZ_G474)">Product Page\</a> •
+&#x20; <a href="[https://github.com/AliasgharZ01/AZ_G474](https://github.com/AliasgharZ01/AZ_G474)">GitHub Repository\</a>
+</p>
 
 ---
 
