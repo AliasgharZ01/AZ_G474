@@ -4,16 +4,9 @@
 &#x20; <img src="Images/AZ_G474_top-view.jpg" width="600" alt="AZ_G474 Top View">
 </p>
 
-<p align="center">
-&#x20; <b>Compact STM32G474 Development Board\</b>
-&#x20; <br>
-&#x20; Hardware Design | Schematic | Datasheet | Documentation
-</p>
+<p align="center">   <b>Compact STM32G474 Development Board</b>   <br>   Hardware Design | Schematic | Datasheet | Documentation </p>
 
-<p align="center">
-&#x20; <a href="[https://lionelectronic.ir/products/7206-AZ_G474](https://lionelectronic.ir/products/7206-AZ_G474)">Product Page\</a> •
-&#x20; <a href="[https://github.com/AliasgharZ01/AZ_G474](https://github.com/AliasgharZ01/AZ_G474)">GitHub Repository\</a>
-</p>
+<p align="center">   <a href="[https://lionelectronic.ir/products/7206-AZ_G474](https://lionelectronic.ir/products/7206-AZ_G474)">Product Page</a> •   <a href="[https://github.com/AliasgharZ01/AZ_G474](https://github.com/AliasgharZ01/AZ_G474)">GitHub Repository</a> </p>
 
 ---
 
@@ -48,9 +41,15 @@ The board features USB Type-C connectivity, SWD programming and debugging, RTC b
 
 ## Board Gallery
 
-\<p align="center">   \<img src="Images/AZ_G474_top-view\.jpg" width="48%" alt="AZ_G474 Top View">   \<img src="Images/AZ_G474_back-view\.jpg" width="48%" alt="AZ_G474 Back View"> \</p>
+<p align="center">
+&#x20; <img src="Images/AZ_G474_top-view.jpg" width="48%" alt="AZ_G474 Top View">
+&#x20; <img src="Images/AZ_G474_back-view.jpg" width="48%" alt="AZ_G474 Back View">
+</p>
 
-\<p align="center">   \<img src="Images/AZ_G474_mcu-closeup.jpg" width="48%" alt="AZ_G474 MCU Close-up">   \<img src="Images/AZ_G474_packaged.jpg" width="48%" alt="AZ_G474 Packaged"> \</p>
+<p align="center">
+&#x20; <img src="Images/AZ_G474_mcu-closeup.jpg" width="48%" alt="AZ_G474 MCU Close-up">
+&#x20; <img src="Images/AZ_G474_packaged.jpg" width="48%" alt="AZ_G474 Packaged">
+</p>
 
 ## Power Supply
 
